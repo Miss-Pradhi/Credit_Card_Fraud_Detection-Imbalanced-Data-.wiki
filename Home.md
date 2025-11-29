@@ -1,2 +1,2 @@
-# Welcome to the Credit Card Fraud Detection - Imbalanced Data wiki!
-[Streamlit App URL](https://eacr2crkd5nsi8mbxjigh8.streamlit.app/)
+# Welcome to the Credit Card Fraud Detection - Imbalanced Data 
+[Streamlit App URL](https://fraud-detection-of-credit-card.streamlit.app/)
